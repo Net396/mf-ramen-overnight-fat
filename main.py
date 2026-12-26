@@ -6,7 +6,8 @@ Cookable as written: broth, timing, seasoning, topping, trick.
 import os
 
 # Trimmed the ingredient list to keep every required element
-# inside the limit, and put the joke in the overnight trick.
+# inside the limit, and put the joke in the overnight trick
+# so the line stays cookable first and funny second.
 TEXT = (
     "Simmer pork bones & ginger 4 hrs, whisk in miso & sesame "
     "oil, boil noodles 90 sec, top with jammy egg & nori "
